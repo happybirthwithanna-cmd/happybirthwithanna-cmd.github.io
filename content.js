@@ -2129,16 +2129,6 @@ window.SITE.ru.coaching = {
   ctaText: "Напиши мне и расскажи немного о том, что хочется изменить. Вместе посмотрим, подходит ли тебе коучинг."
 };
 
-/* front page: coaching option in the chooser */
-window.SITE.en.home.choose.splice(4, 0, { text: "I’m looking for a wellbeing and psychology coach", page: "coaching" });
-window.SITE.ru.home.choose.splice(4, 0, { text: "Мне нужен коуч по благополучию и психологии", page: "coaching" });
-
-/* about page: coaching */
-window.SITE.en.about.paragraphs.splice(1, 0, "After my psychology degree I also began working as a wellbeing and psychology coach, to bring evidence-based approaches to adults facing big decisions and changes. My coaching is Gestalt-informed and follows the EMCC and BPS codes of ethics.");
-window.SITE.ru.about.paragraphs.splice(1, 0, "После диплома по психологии я начала работать и как коуч по благополучию и психологии, чтобы применять подходы, основанные на доказательствах, с теми, кто стоит перед важными решениями и переменами. Мой коучинг опирается на гештальт-подход и следует этическим кодексам EMCC и BPS.");
-window.SITE.en.about.coachingLink = "About my wellbeing and psychology coaching";
-window.SITE.ru.about.coachingLink = "О моём коучинге";
-
 /* ======================= LONDON LANDING (/doula-london) ======================= */
 window.SITE.landings.push({
   slug: "doula-london",

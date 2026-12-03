@@ -13,7 +13,7 @@ const win = {};
 new Function("window", fs.readFileSync(path.join(ROOT, "content.js"), "utf8"))(win);
 const SITE = win.SITE, S = SITE.settings, D = S.domain;
 
-const PAGES = ["home", "pregnancy", "postnatal", "children", "adults", "mentoring", "coaching", "about", "team", "reviews", "payment", "privacy", "contact"];
+const PAGES = ["home", "pregnancy", "postnatal", "children", "adults", "mentoring", "about", "team", "reviews", "payment", "privacy", "contact"];
 const NAV = ["pregnancy", "postnatal", "children", "adults", "mentoring", "about", "reviews", "articles", "contact"];
 const PARTNERS = SITE.partners || [];
 const ARTICLES = SITE.articles || [];
@@ -65,7 +65,7 @@ function header(lang, page, alts = ["en", "ru"]) {
 
 function footer(lang) {
   const T = SITE[lang];
-  const ex = ["pregnancy", "postnatal", "children", "adults", "mentoring", "about", "team", "reviews", "articles", "payment", "privacy", "contact", "coaching", "breastfeeding-check", "consultation", "intake"].map((p) => `<li><a href="${href(lang, lang, p)}">${esc(T.nav[p])}</a></li>`).join("") + `<li><a href="/birth-plan">${esc(T.nav.birthPlan || "Birth plan template")}</a></li>`;
+  const ex = ["pregnancy", "postnatal", "children", "adults", "mentoring", "about", "team", "reviews", "articles", "payment", "privacy", "contact", "breastfeeding-check", "consultation", "intake"].map((p) => `<li><a href="${href(lang, lang, p)}">${esc(T.nav[p])}</a></li>`).join("") + `<li><a href="/birth-plan">${esc(T.nav.birthPlan || "Birth plan template")}</a></li>`;
   const land = landIn(lang).map((l) => `<li><a href="${href(lang, lang, l.slug)}">${esc(l[lang].h1)}</a></li>`).join("");
   return `<div class="rebozo" aria-hidden="true"></div>
 <footer class="foot">
@@ -689,5 +689,10 @@ for (const e of ENTRIES) {
 }
 sm += `  <url><loc>${D}/birth-plan</loc><lastmod>${today}</lastmod></url>\n`;
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), sm + "</urlset>\n");
+// coaching moved to its own site: old /coaching links forward there
+for (const p of ["coaching.html", "ru/coaching.html"]) {
+  fs.mkdirSync(path.dirname(path.join(OUT, p)), { recursive: true });
+  fs.writeFileSync(path.join(OUT, p), '<!doctype html><html><head><meta charset="utf-8"><title>Anna Pifko Coaching</title><link rel="canonical" href="https://annapifko.co.uk/"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=https://annapifko.co.uk/"></head><body><p><a href="https://annapifko.co.uk/">annapifko.co.uk</a></p></body></html>');
+}
 fs.writeFileSync(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${D}/sitemap.xml\n`);
 console.log("Built", ENTRIES.length, "pages into", path.basename(OUT));
