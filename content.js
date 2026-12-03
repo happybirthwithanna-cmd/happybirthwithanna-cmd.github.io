@@ -2156,7 +2156,7 @@ window.SITE.landings.push({
     forWho: [
       "First-time parents who want someone experienced in the room",
       "Parents planning a home birth in London",
-      "Parents booked at King's College Hospital, University Hospital Lewisham, Queen Elizabeth Woolwich, Princess Royal Orpington, St Thomas' or another London unit",
+      "Parents booked at King's College Hospital, University Hospital Lewisham, Queen Elizabeth Woolwich, Princess Royal University Hospital (PRUH) in Orpington, St Thomas' or another London unit",
       "Parents planning a caesarean, or hoping for a VBAC",
       "Russian-speaking families who would rather prepare in Russian"
     ],
@@ -2198,7 +2198,7 @@ window.SITE.landings.push({
     forWho: [
       "Тех, кто рожает впервые и хочет, чтобы рядом был опытный человек",
       "Тех, кто планирует домашние роды в Лондоне",
-      "Тех, кто прикреплён к King's College Hospital, University Hospital Lewisham, Queen Elizabeth Woolwich, Princess Royal Orpington, St Thomas' или другому роддому Лондона",
+      "Тех, кто прикреплён к King's College Hospital, University Hospital Lewisham, Queen Elizabeth Woolwich, Princess Royal University Hospital (PRUH) in Orpington, St Thomas' или другому роддому Лондона",
       "Тех, кто планирует кесарево или естественные роды после кесарева",
       "Русскоязычные семьи, которым спокойнее готовиться по-русски"
     ],
