@@ -2138,3 +2138,93 @@ window.SITE.en.about.paragraphs.splice(1, 0, "After my psychology degree I also 
 window.SITE.ru.about.paragraphs.splice(1, 0, "После диплома по психологии я начала работать и как коуч по благополучию и психологии, чтобы применять подходы, основанные на доказательствах, с теми, кто стоит перед важными решениями и переменами. Мой коучинг опирается на гештальт-подход и следует этическим кодексам EMCC и BPS.");
 window.SITE.en.about.coachingLink = "About my wellbeing and psychology coaching";
 window.SITE.ru.about.coachingLink = "О моём коучинге";
+
+/* ======================= LONDON LANDING (/doula-london) ======================= */
+window.SITE.landings.push({
+  slug: "doula-london",
+  date: "2026-12-03",
+  en: {
+    metaTitle: "Doula in London · Birth & Postnatal Support in English or Russian",
+    description: "Experienced birth and postnatal doula covering London: continuous support in labour at home or in hospital, postnatal visits, feeding help. English and Russian. Free 45-minute consultation.",
+    h1: "Doula in London",
+    lead: "Birth and postnatal support across London, at home or in hospital, in English or Russian, from a doula with ten years' experience.",
+    intro: [
+      "A birth doula stays with you for the whole of your labour: not for a shift, not between other patients. In a busy London maternity unit, having one familiar person beside you from start to finish can change how the whole birth feels.",
+      "I have supported families for ten years and travel into London for births and postnatal visits. I know how London units tend to work, what you can reasonably ask for, and how to help you ask for it."
+    ],
+    forWhoTitle: "Who I support in London",
+    forWho: [
+      "First-time parents who want someone experienced in the room",
+      "Parents planning a home birth in London",
+      "Parents booked at King's College Hospital, University Hospital Lewisham, Queen Elizabeth Woolwich, Princess Royal Orpington, St Thomas' or another London unit",
+      "Parents planning a caesarean, or hoping for a VBAC",
+      "Russian-speaking families who would rather prepare in Russian"
+    ],
+    coversTitle: "What I offer in London",
+    covers: [
+      "Birth support: antenatal meetings, birth plan, on call from 37 weeks, continuous support in labour",
+      "Postnatal doula visits: rest, recovery, feeding and settling at home",
+      "Breastfeeding and bottle-feeding help in your first days and weeks",
+      "Antenatal preparation for you and your birth partner",
+      "Online consultations, wherever you are in London"
+    ],
+    howTitle: "Where I travel",
+    how: [
+      "South-east London: Greenwich, Lewisham, Bexley, Bromley, Woolwich, Eltham, Sidcup, Orpington.",
+      "Central and south London: Southwark, Lambeth, Westminster, Wandsworth, Croydon.",
+      "North, east and west London by arrangement. Tell me your postcode and I will confirm."
+    ],
+    priceTitle: "Price in London",
+    priceText: "Prices in London include travel time and parking, so they are a little higher than in Kent and Medway. Tell me your postcode and what support you are looking for, and I will send you an exact price. The first consultation is free and there is no obligation.",
+    faq: [
+      { q: "Do you travel to all of London?", a: "South-east and central London are easiest for me. For other areas, send me your postcode and I will tell you honestly whether I can reach you quickly enough for labour." },
+      { q: "How quickly can you get to me in labour?", a: "We plan this together before 37 weeks, looking at your route and your hospital. I keep only one client on call around each due date, and have trusted doulas as backup." },
+      { q: "Do you work with NHS midwives?", a: "Yes, and gladly. I carry out no clinical tasks: your midwife looks after the medical side while I look after you." },
+      { q: "Can we do everything in Russian?", a: "Yes. We can prepare and talk in Russian, and I speak to your midwives in English so nothing gets lost." }
+    ],
+    ctaTitle: "Having a baby in London?",
+    ctaText: "Book a free 45-minute online meeting and tell me your postcode. No obligation to go further."
+  },
+  ru: {
+    metaTitle: "Доула в Лондоне · роды и послеродовая поддержка на русском",
+    description: "Русскоязычная доула в Лондоне: непрерывная поддержка в родах дома или в больнице, послеродовые визиты, помощь с кормлением. На русском и английском. Бесплатная консультация 45 минут.",
+    h1: "Доула в Лондоне",
+    lead: "Поддержка в родах и после родов по всему Лондону, дома или в больнице, на русском или английском. Десять лет опыта.",
+    intro: [
+      "Доула на роды находится с тобой всё время родов: не смену и не между другими пациентками. В загруженном лондонском роддоме один знакомый человек рядом от начала до конца может изменить то, как ты проживёшь свои роды.",
+      "Я сопровождаю семьи десять лет и выезжаю в Лондон на роды и послеродовые визиты. Я знаю, как обычно устроены лондонские роддома, о чём там реально договориться и как помочь тебе об этом попросить."
+    ],
+    forWhoTitle: "Кого я сопровождаю в Лондоне",
+    forWho: [
+      "Тех, кто рожает впервые и хочет, чтобы рядом был опытный человек",
+      "Тех, кто планирует домашние роды в Лондоне",
+      "Тех, кто прикреплён к King's College Hospital, University Hospital Lewisham, Queen Elizabeth Woolwich, Princess Royal Orpington, St Thomas' или другому роддому Лондона",
+      "Тех, кто планирует кесарево или естественные роды после кесарева",
+      "Русскоязычные семьи, которым спокойнее готовиться по-русски"
+    ],
+    coversTitle: "Что я предлагаю в Лондоне",
+    covers: [
+      "Сопровождение родов: встречи до родов, план родов, на связи с 37-й недели, непрерывная поддержка в родах",
+      "Послеродовые визиты доулы: отдых, восстановление, кормление, малыш дома",
+      "Помощь с грудным вскармливанием и смесью в первые дни и недели",
+      "Подготовка к родам для тебя и партнёра",
+      "Онлайн-консультации, где бы в Лондоне ты ни была"
+    ],
+    howTitle: "Куда я выезжаю",
+    how: [
+      "Юго-восток Лондона: Гринвич, Луишем, Бексли, Бромли, Вулидж, Элтем, Сидкап, Орпингтон.",
+      "Центр и юг Лондона: Саутуарк, Ламбет, Вестминстер, Уондсворт, Кройдон.",
+      "Север, восток и запад Лондона — по договорённости. Напиши свой индекс, и я подтвержу."
+    ],
+    priceTitle: "Стоимость в Лондоне",
+    priceText: "В Лондоне в цену входят дорога и парковка, поэтому она немного выше, чем в Кенте и Медуэе. Напиши свой индекс и какая поддержка тебе нужна, и я пришлю точную стоимость. Первая консультация бесплатна и ни к чему не обязывает.",
+    faq: [
+      { q: "Ты выезжаешь в любой район Лондона?", a: "Юго-восток и центр мне удобнее всего. Для других районов пришли индекс, и я честно скажу, успею ли доехать к тебе в родах." },
+      { q: "Как быстро ты приедешь, когда начнутся роды?", a: "Мы заранее, до 37 недель, вместе продумываем маршрут и роддом. Рядом с твоим сроком я беру только одну клиентку на дежурство, и у меня есть проверенные доулы на подстраховку." },
+      { q: "Ты работаешь вместе с акушерками NHS?", a: "Да, и с радостью. Я не выполняю медицинских манипуляций: акушерка отвечает за медицинскую часть, а я — за тебя." },
+      { q: "Можно всё на русском?", a: "Да. Готовимся и общаемся по-русски, а с акушерками я говорю по-английски, чтобы ничего не потерялось." }
+    ],
+    ctaTitle: "Рожаешь в Лондоне?",
+    ctaText: "Запишись на бесплатную онлайн-встречу на 45 минут и напиши свой индекс. Это ни к чему не обязывает."
+  }
+});
