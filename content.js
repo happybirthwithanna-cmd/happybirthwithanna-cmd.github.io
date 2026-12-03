@@ -2144,8 +2144,8 @@ window.SITE.landings.push({
   slug: "doula-london",
   date: "2026-12-03",
   en: {
-    metaTitle: "Doula in London · Birth & Postnatal Support in English or Russian",
-    description: "Experienced birth and postnatal doula covering London: continuous support in labour at home or in hospital, postnatal visits, feeding help. English and Russian. Free 45-minute consultation.",
+    metaTitle: "Doula in London · Birth Support from £2,300 · English or Russian",
+    description: "Experienced birth and postnatal doula covering London: continuous support in labour at home or in hospital, postnatal visits, feeding help. Birth support from £2,300. English and Russian. Free 45-minute consultation.",
     h1: "Doula in London",
     lead: "Birth and postnatal support across London, at home or in hospital, in English or Russian, from a doula with ten years' experience.",
     intro: [
@@ -2175,7 +2175,7 @@ window.SITE.landings.push({
       "North, east and west London by arrangement. Tell me your postcode and I will confirm."
     ],
     priceTitle: "Price in London",
-    priceText: "Prices in London include travel time and parking, so they are a little higher than in Kent and Medway. Tell me your postcode and what support you are looking for, and I will send you an exact price. The first consultation is free and there is no obligation.",
+    priceText: "In London my birth packages are at the upper end of my price range, as this covers travel time and parking: Birth support 2-in-1 £2,300, Birth support 3-in-1 £2,500, Birth support 4-in-1 £2,800. For postnatal visits and other services, tell me your postcode and I will send you an exact price. The first consultation is free and there is no obligation.",
     faq: [
       { q: "Do you travel to all of London?", a: "South-east and central London are easiest for me. For other areas, send me your postcode and I will tell you honestly whether I can reach you quickly enough for labour." },
       { q: "How quickly can you get to me in labour?", a: "We plan this together before 37 weeks, looking at your route and your hospital. I keep only one client on call around each due date, and have trusted doulas as backup." },
@@ -2186,8 +2186,8 @@ window.SITE.landings.push({
     ctaText: "Book a free 45-minute online meeting and tell me your postcode. No obligation to go further."
   },
   ru: {
-    metaTitle: "Доула в Лондоне · роды и послеродовая поддержка на русском",
-    description: "Русскоязычная доула в Лондоне: непрерывная поддержка в родах дома или в больнице, послеродовые визиты, помощь с кормлением. На русском и английском. Бесплатная консультация 45 минут.",
+    metaTitle: "Доула в Лондоне · сопровождение родов от £2 300 · на русском",
+    description: "Русскоязычная доула в Лондоне: непрерывная поддержка в родах дома или в больнице, послеродовые визиты, помощь с кормлением. Сопровождение родов от £2 300. На русском и английском. Бесплатная консультация 45 минут.",
     h1: "Доула в Лондоне",
     lead: "Поддержка в родах и после родов по всему Лондону, дома или в больнице, на русском или английском. Десять лет опыта.",
     intro: [
@@ -2217,7 +2217,7 @@ window.SITE.landings.push({
       "Север, восток и запад Лондона — по договорённости. Напиши свой индекс, и я подтвержу."
     ],
     priceTitle: "Стоимость в Лондоне",
-    priceText: "В Лондоне в цену входят дорога и парковка, поэтому она немного выше, чем в Кенте и Медуэе. Напиши свой индекс и какая поддержка тебе нужна, и я пришлю точную стоимость. Первая консультация бесплатна и ни к чему не обязывает.",
+    priceText: "В Лондоне пакеты сопровождения родов стоят по верхней границе моего диапазона цен, потому что включают дорогу и парковку: базовый пакет — £2 300, расширенный — £2 500, полный — £2 800. Для послеродовых визитов и других услуг напиши свой индекс, и я пришлю точную стоимость. Первая консультация бесплатна и ни к чему не обязывает.",
     faq: [
       { q: "Ты выезжаешь в любой район Лондона?", a: "Юго-восток и центр мне удобнее всего. Для других районов пришли индекс, и я честно скажу, успею ли доехать к тебе в родах." },
       { q: "Как быстро ты приедешь, когда начнутся роды?", a: "Мы заранее, до 37 недель, вместе продумываем маршрут и роддом. Рядом с твоим сроком я беру только одну клиентку на дежурство, и у меня есть проверенные доулы на подстраховку." },
